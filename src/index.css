@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Frank Ruhl Libre", Georgia, serif;
+  --font-sans: "Heebo", system-ui, -apple-system, sans-serif;
+
+  --color-cream: #FAF7F2;
+  --color-cream-subtle: #F4EFE7;
+  --color-surface: #FFFFFF;
+  --color-stone-border: #E8E0D5;
+  --color-stone-strong: #D6C9B9;
+  --color-espresso: #231B16;
+  --color-taupe: #75675C;
+  --color-terracotta: #B85D3B;
+  --color-terracotta-dark: #9D4A2B;
+  --color-terracotta-soft: #F7EBE5;
+  --color-olive: #2F6F4E;
+  --color-olive-soft: #ECF4EF;
+  --color-amber-warm: #B4691E;
+  --color-amber-soft: #FBF3E8;
+  --color-crimson: #B9382C;
+  --color-crimson-soft: #FCEEEB;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-cream);
+    color: var(--color-espresso);
+    direction: rtl;
+  }
+
+  h1, h2, .font-editorial {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button, a, input, select, textarea {
+    font-family: inherit;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--color-terracotta);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Refined subtle scrollbars for schedule grids */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D6C9B9;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B8A997;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

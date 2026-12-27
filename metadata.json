@@ -1,0 +1,6 @@
+{
+  "name": "יומן המספרה",
+  "description": "אפליקציה לניהול תורים, זמנים, לקוחות, נוסחאות צבע ומחירון למספרה בעברית מלאה עם שמירה מקומית.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
